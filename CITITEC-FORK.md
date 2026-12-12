@@ -19,7 +19,7 @@ tests it, builds it and pushes the image to `ghcr.io/cititec-pty-ltd/veeam-vi-mc
 | Kind of change | Branch from | Goes to |
 |----------------|-------------|---------|
 | Fix or improvement that is useful to everyone | Veeam's current `main` (`upstream/main`) | A PR to `veeam-ai/veeam-mcp-server`, **and** the same branch merged into our `main` |
-| Cititec-only: `cititec-*.yml` workflows, this file, the note at the top of `README.md` | Our `main` | Our `main` only - never in a PR to Veeam |
+| Cititec-only: `cititec-*.yml` workflows, `.claude/CLAUDE.md`, this file, the note at the top of `README.md` | Our `main` | Our `main` only - never in a PR to Veeam |
 
 Never open a PR to Veeam from our `main`: it carries the Cititec-only changes.
 
